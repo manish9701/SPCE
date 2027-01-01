@@ -2,6 +2,7 @@
   "name": "spce",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://manish9701.github.io/SPCE",
   "dependencies": {
     "@fullcalendar/daygrid": "^6.1.15",
     "@fullcalendar/react": "^6.1.15",

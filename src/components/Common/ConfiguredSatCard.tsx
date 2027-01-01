@@ -1,6 +1,6 @@
 import React, { useState, useCallback, useEffect, useMemo } from 'react';
 import { LineChart, Line, ResponsiveContainer } from 'recharts';
-import { FiArrowUpRight} from 'react-icons/fi';
+import { ArrowUpRight } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { lazy, Suspense } from 'react';
 
@@ -356,7 +356,7 @@ const ConfiguredSatCard = React.memo<ConfiguredSatCardProps>(({ satellite }) => 
                         onClick={handleDashboardClick}
                         className="bg-black text-white p-1.5 group hover:bg-gray-800 transition-colors"
                         aria-label="View Dashboard">
-                        <FiArrowUpRight />
+                        <ArrowUpRight />
                     </button>
                 )}
             </div>

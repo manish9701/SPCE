@@ -11,7 +11,7 @@ const Services: React.FC = () => {
       .then(data => {
         const categoryArray = Object.keys(data).map(key => ({
           name: key,
-          image: data[key].image || '/images/EO.gif',
+          image: data[key].image || `${process.env.PUBLIC_URL}/images/EO.gif`,
         }));
         setCategories(categoryArray);
       })

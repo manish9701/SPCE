@@ -278,16 +278,6 @@ const UnifiedConsole: React.FC = () => {
   const [runningCommandTime, setRunningCommandTime] = useState(0);
   const commandContainerRef = useRef<HTMLDivElement>(null);
 
-  // Initialize console
-  useEffect(() => {
-    const initSystem = () => {
-      addLog('System initialized. Welcome to SatelliteOS v1.0.', 'info');
-      addLog('Type "help" for available commands.', 'info');
-    };
-    
-    initSystem();
-  }, []);
-
   // Function to add a log entry
   const addLog = useCallback((message: string, type: LogEntry['type'] = 'info') => {
     const now = new Date();
@@ -303,6 +293,12 @@ const UnifiedConsole: React.FC = () => {
       return newLogs.slice(-MAX_LOGS);
     });
   }, []);
+
+  // Initialize console
+  useEffect(() => {
+    addLog('System initialized. Welcome to SatelliteOS v1.0.', 'info');
+    addLog('Type "help" for available commands.', 'info');
+  }, [addLog]);
 
   // Function to get log statistics
   const getLogStats = () => ({
@@ -339,14 +335,6 @@ const UnifiedConsole: React.FC = () => {
 
   // Function to add a command
   const addCommand = useCallback(() => {
-    const now = new Date();
-    const timestamp = now.toLocaleTimeString('en-US', {
-      hour12: false,
-      hour: '2-digit',
-      minute: '2-digit',
-      second: '2-digit'
-    });
-    
     const newCommand: Command = {
       id: Date.now().toString(),
       type: selectedCommand,
@@ -421,7 +409,6 @@ const UnifiedConsole: React.FC = () => {
   const commandStats = getCommandStats();
   const logStats = getLogStats();
   const runningCommand = commands.find(cmd => cmd.status === 'running');
-  const queuedCommands = commands.filter(cmd => cmd.status === 'queued');
 
   // Effect to add scroll effect for logs
   useEffect(() => {

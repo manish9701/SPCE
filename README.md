@@ -21,6 +21,9 @@ To run the project, you will need to execute the following commands in separate 
   
   This command starts a JSON server that watches the `db.json` file for changes and serves it on port 3005. This simulates a database for this application.
 
+## GitHub Pages
+
+The frontend is published at [https://manish9701.github.io/SPCE/](https://manish9701.github.io/SPCE/). GitHub Pages only hosts static files; the app's API calls currently point to `localhost:3001` and `localhost:3005`, so API-driven features need those services hosted separately and their URLs updated before they can work online.
 
 
 

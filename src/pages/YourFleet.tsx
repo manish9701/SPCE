@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import ConfiguredSatCard from '../components/Common/ConfiguredSatCard';
-import {  FiChevronLeft, FiChevronRight } from 'react-icons/fi';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
 
 // Navbar Components
 /* const SearchBar = () => (
@@ -49,7 +49,7 @@ const Pagination = ({ currentPage, totalPages, setCurrentPage }: {
             disabled={currentPage === 0}
             className="group h-6 p-1.5 bg-black text-white text-[10px] font-medium disabled:bg-gray-300 rounded-sm flex items-center gap-1"
         >
-            <FiChevronLeft size={16}/>
+            <ChevronLeft size={16}/>
             <span className="hidden group-hover:inline">PREV</span>
         </button>
         <span className="text-[10px] font-medium text-gray-500">
@@ -61,7 +61,7 @@ const Pagination = ({ currentPage, totalPages, setCurrentPage }: {
             className="group h-6 p-1.5 bg-black text-white text-[10px] font-medium disabled:bg-gray-300 rounded-sm flex items-center gap-1"
         >
             <span className="hidden group-hover:inline">NEXT</span>
-            <FiChevronRight size={16}/>
+            <ChevronRight size={16}/>
         </button>
     </div>
 );

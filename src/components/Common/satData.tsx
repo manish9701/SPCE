@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useMemo, Suspense, lazy, useContext } from 'react';
 import { motion} from 'framer-motion';
 import { NoradIdContext, SatelliteContext, ExpandedViewContext } from '../../pages/dash';
-import { MdAdd } from "react-icons/md";
+import { Plus } from 'lucide-react';
 
 
 export interface SatellitePosition {
@@ -238,7 +238,7 @@ const SatData: React.FC = () => {
           whileTap={{ scale: 0.95 }}
           onClick={() => setExpanded(!expanded)}
         >
-          <MdAdd size={18} />
+          <Plus size={18} />
         </motion.button>
       </div>
       

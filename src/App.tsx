@@ -11,7 +11,7 @@ import YourFleet from './pages/YourFleet';
 
 const App: React.FC = () => {
   return (
-    <Router>
+    <Router basename={process.env.PUBLIC_URL}>
       <div className="flex flex-col h-screen bg-black text-white">
         <Header />
         <main className="flex-grow">

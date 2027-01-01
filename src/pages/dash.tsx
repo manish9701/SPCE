@@ -1,5 +1,4 @@
 import React, { useEffect, createContext, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
 import SatData from '../components/Common/satData';
 import InstrumentData from '../components/Common/dash/instrumentdata';
 import SW from '../components/Common/dash/sw';
@@ -22,7 +21,6 @@ export const ExpandedViewContext = createContext<{
 }>({ expanded: false, setExpanded: () => {} });
 
 const Dashboard: React.FC = () => {
-  const navigate = useNavigate();
   const [noradId, setNoradId] = useState<number | null>(null);
   const [satelliteData, setSatelliteData] = useState<SatelliteData | null>(null);
   const [expanded, setExpanded] = useState(false);

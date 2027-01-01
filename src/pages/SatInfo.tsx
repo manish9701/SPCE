@@ -212,7 +212,7 @@ const SatInfo: React.FC = () => {
 											className="absolute bottom-full left-0 w-full overflow-hidden"
 										>
 											<img 
-												src="/images/ve1.png" 
+												src={`${process.env.PUBLIC_URL}/images/ve1.png`}
 												alt="Custom Solution" 
 												className="w-full object-cover"
 												style={{ height: '200px' }}
@@ -291,7 +291,7 @@ const SatInfo: React.FC = () => {
 									<div 
 										className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
 										style={{
-											backgroundImage: 'url(/images/confirm.gif)',
+											backgroundImage: `url(${process.env.PUBLIC_URL}/images/confirm.gif)`,
 											backgroundSize: 'cover',
 											backgroundPosition: 'center',
 											backgroundRepeat: 'repeat',

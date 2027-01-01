@@ -6,7 +6,7 @@ import { useSatelliteData } from '../satData';
 
 const CustomSatellite: React.FC<{ orientation: { yaw: number; pitch: number; roll: number } }> = ({ orientation }) => {
   const satelliteRef = useRef<THREE.Group>(null);
-  const { scene } = useGLTF('/models/cubeo.glb');
+  const { scene } = useGLTF(`${process.env.PUBLIC_URL}/models/cubeo.glb`);
 
   useEffect(() => {
     scene.traverse((child) => {
@@ -120,6 +120,6 @@ const SatelliteOrientation: React.FC = () => {
   );
 };
 
-useGLTF.preload('/models/cubeo.glb');
+useGLTF.preload(`${process.env.PUBLIC_URL}/models/cubeo.glb`);
 
 export default SatelliteOrientation;
